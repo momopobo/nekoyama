@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ねこやま | NEKOYAMA — アプリ・ゲーム開発</title>
+<meta name="description" content="ねこやま（NEKOYAMA）は名古屋を拠点とする個人事業のアプリ・ゲーム開発事業者です。スマートフォンアプリ、ブラウザゲーム、デジタルコンテンツの企画・開発・運営を行っています。">
+<style>
+  :root{
+    --ink:#2b2620; --sub:#6f6659; --bg:#faf7f2; --card:#ffffff;
+    --accent:#c96f2e; --accent-soft:#f3e3d3; --line:#e5ddd0;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.8; font-size:16px;}
+  a{color:var(--accent); text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .wrap{max-width:880px; margin:0 auto; padding:0 20px;}
+  header{border-bottom:1px solid var(--line); background:var(--card);}
+  .header-in{display:flex; align-items:center; justify-content:space-between; padding:18px 0;}
+  .logo{font-size:22px; font-weight:700; letter-spacing:.08em;}
+  .logo small{display:block; font-size:11px; letter-spacing:.35em; color:var(--sub); font-weight:600;}
+  nav a{margin-left:22px; color:var(--ink); font-size:14px;}
+  .hero{padding:72px 0 56px; text-align:left;}
+  .hero h1{font-size:32px; line-height:1.5; font-weight:700; margin-bottom:18px;}
+  .hero p{color:var(--sub); max-width:640px;}
+  .hero .tag{display:inline-block; background:var(--accent-soft); color:var(--accent);
+    font-size:12px; font-weight:700; letter-spacing:.15em; padding:4px 12px; border-radius:999px; margin-bottom:20px;}
+  section{padding:40px 0;}
+  h2{font-size:20px; margin-bottom:20px; padding-bottom:8px; border-bottom:2px solid var(--accent-soft);}
+  .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px;}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:22px;}
+  .card h3{font-size:16px; margin-bottom:8px;}
+  .card p{font-size:14px; color:var(--sub);}
+  .work{border-left:3px solid var(--accent); padding:4px 0 4px 16px; margin-bottom:22px;}
+  .work h3{font-size:16px;}
+  .work .status{font-size:12px; color:var(--accent); font-weight:700;}
+  .work p{font-size:14px; color:var(--sub);}
+  table.info{width:100%; border-collapse:collapse; background:var(--card);
+    border:1px solid var(--line); border-radius:12px; overflow:hidden;}
+  table.info th, table.info td{padding:14px 18px; text-align:left; font-size:14px; vertical-align:top;}
+  table.info th{width:140px; background:#f6f1e9; font-weight:700; border-bottom:1px solid var(--line);}
+  table.info td{border-bottom:1px solid var(--line);}
+  table.info tr:last-child th, table.info tr:last-child td{border-bottom:none;}
+  footer{border-top:1px solid var(--line); padding:28px 0 40px; margin-top:24px;
+    color:var(--sub); font-size:13px; text-align:center;}
+  @media (max-width:600px){
+    .hero{padding:48px 0 36px;} .hero h1{font-size:25px;}
+    nav a{margin-left:14px; font-size:13px;}
+    table.info th{width:104px;}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap header-in">
+    <div class="logo">ねこやま<small>NEKOYAMA</small></div>
+    <nav>
+      <a href="#business">事業内容</a>
+      <a href="#works">作品</a>
+      <a href="#about">事業者情報</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <span class="tag">APP &amp; GAME DEVELOPMENT</span>
+    <h1>小さなアプリとゲームを、<br>ひとつずつ丁寧に作っています。</h1>
+    <p>ねこやま（NEKOYAMA）は、名古屋を拠点とする個人事業の開発事業者です。スマートフォンアプリ、ブラウザゲーム、デジタルコンテンツの企画・開発・運営を行っています。</p>
+  </div>
+
+  <section id="business">
+    <h2>事業内容</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>スマートフォンアプリ開発</h3>
+        <p>Android向けアプリの企画・開発・ストア運営。学習・トレーニング系の実用アプリを中心に手がけています。</p>
+      </div>
+      <div class="card">
+        <h3>ゲーム開発</h3>
+        <p>ブラウザとスマートフォンで遊べる小規模ゲームの開発。短い時間で遊べるカジュアルな作品を制作しています。</p>
+      </div>
+      <div class="card">
+        <h3>デジタルコンテンツ</h3>
+        <p>電子書籍・教材などのデジタルコンテンツの制作と販売。オンラインストアを通じて提供しています。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <h2>作品</h2>
+    <div class="work">
+      <h3>損切り・利確 判断シミュレーター</h3>
+      <span class="status">Android / Windows — Google Play クローズドテスト中</span>
+      <p>実際のお金を使わず、合成チャートと仮想残高で「損切り・利確・様子見」の出口判断を繰り返し練習するトレーニングアプリです。</p>
+    </div>
+    <div class="work">
+      <h3>ねこパンチラッシュ</h3>
+      <span class="status">ブラウザゲーム — 公開中</span>
+      <p>4匹の猫が的をパンチする60秒のタップアクション。コンボとフィーバーをつなぎ、コインで装備を強化していくゲームです。</p>
+    </div>
+    <div class="work">
+      <h3>ねこのいたずら大作戦</h3>
+      <span class="status">ブラウザゲーム — 公開中</span>
+      <p>猫たちが家族に見つからないようにいたずらを進める、タップとドラッグの謎解きゲームシリーズです。</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>事業者情報</h2>
+    <table class="info">
+      <tr><th>屋号</th><td>ねこやま（NEKOYAMA）</td></tr>
+      <tr><th>所在地</th><td>〒450-0002<br>愛知県名古屋市中村区名駅3-4-10 アルティメイト名駅1st 2階</td></tr>
+      <tr><th>事業内容</th><td>スマートフォンアプリ開発、ゲーム開発、デジタルコンテンツの制作・販売</td></tr>
+      <tr><th>お問い合わせ</th><td><a href="mailto:kinako-lab@muse.ai">kinako-lab@muse.ai</a></td></tr>
+    </table>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">© 2026 ねこやま NEKOYAMA</div>
+</footer>
+</body>
+</html>
