@@ -21,18 +21,22 @@
   .logo{font-size:22px; font-weight:700; letter-spacing:.08em;}
   .logo small{display:block; font-size:11px; letter-spacing:.35em; color:var(--sub); font-weight:600;}
   nav a{margin-left:22px; color:var(--ink); font-size:14px;}
-  .hero{padding:72px 0 56px; text-align:left;}
+  .hero{padding:56px 0 48px; display:flex; gap:32px; align-items:center;}
+  .hero-text{flex:1;}
   .hero h1{font-size:32px; line-height:1.5; font-weight:700; margin-bottom:18px;}
   .hero p{color:var(--sub); max-width:640px;}
   .hero .tag{display:inline-block; background:var(--accent-soft); color:var(--accent);
     font-size:12px; font-weight:700; letter-spacing:.15em; padding:4px 12px; border-radius:999px; margin-bottom:20px;}
+  .hero-img{flex:0 0 240px;}
+  .hero-img img{width:240px; height:240px; object-fit:cover; border-radius:24px; display:block;}
   section{padding:40px 0;}
   h2{font-size:20px; margin-bottom:20px; padding-bottom:8px; border-bottom:2px solid var(--accent-soft);}
   .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px;}
   .card{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:22px;}
   .card h3{font-size:16px; margin-bottom:8px;}
   .card p{font-size:14px; color:var(--sub);}
-  .work{border-left:3px solid var(--accent); padding:4px 0 4px 16px; margin-bottom:22px;}
+  .work{border-left:3px solid var(--accent); padding:4px 0 4px 16px; margin-bottom:22px; overflow:hidden;}
+  .work img{float:left; width:110px; height:110px; object-fit:cover; border-radius:14px; margin:2px 16px 6px 0;}
   .work h3{font-size:16px;}
   .work .status{font-size:12px; color:var(--accent); font-weight:700;}
   .work p{font-size:14px; color:var(--sub);}
@@ -45,8 +49,14 @@
   footer{border-top:1px solid var(--line); padding:28px 0 40px; margin-top:24px;
     color:var(--sub); font-size:13px; text-align:center;}
   @media (max-width:600px){
-    .hero{padding:48px 0 36px;} .hero h1{font-size:25px;}
-    nav a{margin-left:14px; font-size:13px;}
+    .hero{padding:40px 0 32px; flex-direction:column; text-align:left;}
+    .hero h1{font-size:25px;}
+    .hero-img{flex:none;}
+    .header-in{flex-direction:column; align-items:flex-start; gap:10px; padding:14px 0;}
+    .logo{white-space:nowrap;}
+    nav{display:flex; flex-wrap:wrap; gap:4px 14px;}
+    nav a{margin-left:0; font-size:13px; white-space:nowrap;}
+    .work img{width:84px; height:84px;}
     table.info th{width:104px;}
   }
 </style>
@@ -57,17 +67,22 @@
     <div class="logo">ねこやま<small>NEKOYAMA</small></div>
     <nav>
       <a href="#business">事業内容</a>
-      <a href="#works">作品</a>
-      <a href="#about">事業者情報</a>
+      <a href="#works">作品・事業</a>
+      <a href="#about">特定商取引法に基づく表記</a>
     </nav>
   </div>
 </header>
 
 <div class="wrap">
   <div class="hero">
-    <span class="tag">APP &amp; GAME DEVELOPMENT</span>
-    <h1>小さなアプリとゲームを、<br>ひとつずつ丁寧に作っています。</h1>
-    <p>ねこやま（NEKOYAMA）は、名古屋を拠点とする個人事業の開発事業者です。スマートフォンアプリ、ブラウザゲーム、デジタルコンテンツの企画・開発・運営を行っています。</p>
+    <div class="hero-text">
+      <span class="tag">APP &amp; GAME DEVELOPMENT</span>
+      <h1>小さなアプリとゲームを、<br>ひとつずつ丁寧に作っています。</h1>
+      <p>ねこやま（NEKOYAMA）は、名古屋を拠点とする個人事業の開発事業者です。スマートフォンアプリ、ブラウザゲーム、デジタルコンテンツの企画・開発・運営を行っています。</p>
+    </div>
+    <div class="hero-img">
+      <img src="character/cat-bread.png" alt="ねこやまの看板猫（食パン）">
+    </div>
   </div>
 
   <section id="business">
@@ -79,41 +94,106 @@
       </div>
       <div class="card">
         <h3>ゲーム開発</h3>
-        <p>ブラウザとスマートフォンで遊べる小規模ゲームの開発。短い時間で遊べるカジュアルな作品を制作しています。</p>
+        <p>スマートフォンとブラウザ、Robloxで遊べる小規模ゲームの開発。短い時間で遊べるカジュアルな作品を制作しています。</p>
       </div>
       <div class="card">
         <h3>デジタルコンテンツ</h3>
         <p>電子書籍・教材などのデジタルコンテンツの制作と販売。オンラインストアを通じて提供しています。</p>
       </div>
+      <div class="card">
+        <h3>資料作成・リサーチ</h3>
+        <p>市場・競合リサーチと提案資料の作成。ココナラで受付しています。</p>
+      </div>
+      <div class="card">
+        <h3>クロスステッチ図案（ステッチ工房）</h3>
+        <p>初心者向けのクロスステッチ図案の制作と販売。minne、BOOTH、Etsyで販売しています。</p>
+      </div>
+      <div class="card">
+        <h3>日本旅行プランナー（JapanTripKit）</h3>
+        <p>海外のお客様向けに、日本旅行のガイドブックとプランナーをEtsyで販売しています。</p>
+      </div>
     </div>
   </section>
 
   <section id="works">
-    <h2>作品</h2>
+    <h2>作品・事業</h2>
     <div class="work">
+      <img src="scene/scene-simulator.webp" alt="チャートを見る猫">
       <h3>損切り・利確 判断シミュレーター</h3>
-      <span class="status">Android / Windows — Google Play クローズドテスト中</span>
-      <p>実際のお金を使わず、合成チャートと仮想残高で「損切り・利確・様子見」の出口判断を繰り返し練習するトレーニングアプリです。</p>
+      <span class="status">Android — Google Play公開中</span>
+      <p>実際のお金を使わず、合成チャートと仮想残高で「損切り・利確・様子見」の出口判断を繰り返し練習するトレーニングアプリです。<br>
+      <a href="https://play.google.com/store/apps/details?id=jp.xsw.tradingtrainer">Google Playで見る</a></p>
     </div>
     <div class="work">
+      <img src="scene/scene-punch.webp" alt="的をパンチする猫">
       <h3>ねこパンチラッシュ</h3>
-      <span class="status">ブラウザゲーム — 公開中</span>
-      <p>4匹の猫が的をパンチする60秒のタップアクション。コンボとフィーバーをつなぎ、コインで装備を強化していくゲームです。</p>
+      <span class="status">Android — Google Play公開中</span>
+      <p>4匹の猫が的をパンチする60秒のタップアクション。コンボとフィーバーをつなぎ、コインで装備を強化していくゲームです。<br>
+      <a href="https://play.google.com/store/apps/details?id=jp.nekoyama.punchrush">Google Playで見る</a></p>
     </div>
     <div class="work">
+      <img src="scene/scene-itazura.webp" alt="刺身に手を伸ばす猫">
       <h3>ねこのいたずら大作戦</h3>
-      <span class="status">ブラウザゲーム — 公開中</span>
-      <p>猫たちが家族に見つからないようにいたずらを進める、タップとドラッグの謎解きゲームシリーズです。</p>
+      <span class="status">開発中</span>
+      <p>猫たちが家族に見つからないようにいたずらを進める、タップとドラッグの謎解きゲームシリーズです。全23ステージ完成、公開に向けて準備中です。</p>
+    </div>
+    <div class="work">
+      <img src="scene/scene-petegg.webp" alt="卵を抱く猫">
+      <h3>Pet Egg Simulator（Roblox）</h3>
+      <span class="status">Roblox — 公開中</span>
+      <p>卵を孵してペットを集めるシミュレーションゲームです。<br>
+      <a href="https://www.roblox.com/games/111227499538506/Pet-Egg-Simulator">Robloxで遊ぶ</a></p>
+    </div>
+    <div class="work">
+      <img src="scene/scene-fish.webp" alt="釣りをする猫">
+      <h3>Fish Collector Simulator（Roblox）</h3>
+      <span class="status">Roblox — 開発中</span>
+      <p>釣りで魚を集めるコレクションシミュレーションゲームです。公開に向けて準備中です。</p>
+    </div>
+    <div class="work">
+      <img src="scene/scene-recipe.webp" alt="料理をする猫">
+      <h3>わたしのレシピノート</h3>
+      <span class="status">開発中</span>
+      <p>レシピを記録して、AIシェフが献立を提案するレシピ管理アプリです。</p>
+    </div>
+    <div class="work">
+      <img src="scene/scene-stitch.webp" alt="クロスステッチをする猫">
+      <h3>ステッチ工房</h3>
+      <span class="status">クロスステッチ図案 — 販売中</span>
+      <p>初めてでも刺せる小さな図案を中心に販売しています。<br>
+      <a href="https://minne.com/@nekoya">minneで見る</a> ／ <a href="https://hkobo.booth.pm">BOOTHで見る</a> ／ <a href="https://www.etsy.com/shop/JapanTripKitShop">Etsyで見る</a></p>
+    </div>
+    <div class="work">
+      <img src="scene/scene-travel.webp" alt="旅行する猫">
+      <h3>JapanTripKit</h3>
+      <span class="status">日本旅行プランナー — 販売中（Etsy）</span>
+      <p>海外のお客様向けの日本旅行ガイドブックとプランナーです。<br>
+      <a href="https://www.etsy.com/shop/JapanTripKitShop">Etsyで見る</a></p>
+    </div>
+    <div class="work">
+      <img src="scene/scene-note.webp" alt="ノートを書く猫">
+      <h3>note・Brain</h3>
+      <span class="status">記事・教材 — 公開中</span>
+      <p>AI活用の実践記事と教材を公開しています。<br>
+      <a href="https://note.com/nekoyama_oka">noteで見る</a></p>
+    </div>
+    <div class="work">
+      <h3>AIおばあちゃん「せつ子」</h3>
+      <p><a href="https://www.instagram.com/setsuko_1938">Instagram</a> ／ <a href="https://www.threads.com/@setsuko_1938">Threads</a> ／ <a href="https://www.tiktok.com/@setsuko1938">TikTok</a> ／ <a href="https://youtube.com/channel/UC5Cd8vJflB0RdyTLAAZyGfg">YouTube</a> ／ <a href="https://x.com/setsuko1938">X</a></p>
     </div>
   </section>
 
   <section id="about">
-    <h2>事業者情報</h2>
+    <h2>特定商取引法に基づく表記</h2>
     <table class="info">
-      <tr><th>屋号</th><td>ねこやま（NEKOYAMA）</td></tr>
+      <tr><th>販売事業者</th><td>ねこやま（NEKOYAMA）</td></tr>
       <tr><th>所在地</th><td>〒450-0002<br>愛知県名古屋市中村区名駅3-4-10 アルティメイト名駅1st 2階</td></tr>
-      <tr><th>事業内容</th><td>スマートフォンアプリ開発、ゲーム開発、デジタルコンテンツの制作・販売</td></tr>
       <tr><th>お問い合わせ</th><td><a href="mailto:kinako-lab@muse.ai">kinako-lab@muse.ai</a></td></tr>
+      <tr><th>販売価格</th><td>各商品・サービスの販売ページに表示する価格（消費税込み）</td></tr>
+      <tr><th>商品代金以外の必要料金</th><td>インターネット接続に必要な通信料はお客様のご負担となります</td></tr>
+      <tr><th>支払方法・支払時期</th><td>各販売プラットフォーム（Google Play、Brain、note等）の定める方法・時期によります</td></tr>
+      <tr><th>引渡時期</th><td>デジタルコンテンツは、決済完了後、各プラットフォームの定める方法で直ちにご利用いただけます</td></tr>
+      <tr><th>返品・キャンセル</th><td>デジタルコンテンツの性質上、購入後の返品・キャンセルはお受けできません。ただし各プラットフォームの返金ポリシーが適用される場合はその定めによります</td></tr>
     </table>
   </section>
 </div>
